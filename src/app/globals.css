@@ -60,6 +60,7 @@ footer .sig { display: inline-flex; align-items: center; gap: 8px; text-transfor
   position: absolute; inset: 0; background: var(--bg); color: #fff;
   mix-blend-mode: multiply; display: grid; place-items: center;
   container-type: inline-size;
+  pointer-events: none; will-change: opacity;
 }
 .lens-word {
   font-family: var(--f-display); font-weight: 900; text-transform: uppercase; line-height: .8;

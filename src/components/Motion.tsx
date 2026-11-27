@@ -74,8 +74,10 @@ export default function Motion() {
       const lensTl = gsap.timeline({ defaults: { ease: "none" } });
       lensTl
         .to(".lens-ui", { autoAlpha: 0, y: -24, duration: 0.12 }, 0)
-        .fromTo(word, { scale: 1 }, { scale: 16, duration: 0.8, ease: "power2.in", force3D: true }, 0)
-        .fromTo(mask, { autoAlpha: 1 }, { autoAlpha: 0, duration: 0.2 }, 0.6)
+        // a camada da palavra nunca é escondida (só fica transparente): assim o navegador não precisa
+        // redesenhá-la ampliada quando a pessoa rola de volta para cima, o que causava travadas e piscadas
+        .fromTo(word, { scale: 1 }, { scale: 12, duration: 0.8, ease: "power2.in", force3D: true }, 0)
+        .fromTo(mask, { opacity: 1 }, { opacity: 0, duration: 0.2 }, 0.6)
         .fromTo(".lens-img img", { scale: 1.2 }, { scale: 1, duration: 0.8, ease: "power1.out", force3D: true }, 0)
         .fromTo(".lens-cap", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.15, ease: "power2.out" }, 0.8)
         .to({}, { duration: 0.2 });

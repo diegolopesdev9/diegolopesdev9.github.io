@@ -28,7 +28,7 @@ export default function Home() {
             <div className="wrap">
               <h1 id="t-lens" className="lens-sub">Sites, sistemas e agentes de IA para empresas que querem <b>crescer na internet</b>. Do design ao ar, você fala direto com quem faz.</h1>
               <a className="cta-main" href="https://wa.me/5515996118670?text=Ol%C3%A1%2C%20Diego!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">Pedir orçamento ↗</a>
-              <span className="scroll-cue mono"><i aria-hidden="true"></i>Role para entrar</span>
+              <span className="scroll-cue mono"><i aria-hidden="true"></i>Explore</span>
             </div>
           </div>
           <div className="lens-cap">
