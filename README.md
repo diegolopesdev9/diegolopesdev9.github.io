@@ -32,4 +32,3 @@ npm run dev
 
 - WhatsApp: (15) 99611-8670
 - E-mail: diegolopes.dev9@gmail.com
-- LinkedIn: [diegolopesoliveira](https://www.linkedin.com/in/diegolopesoliveira)

@@ -1,4 +1,4 @@
-/* Portfólio Diego Lopes · tema escuro único com destaque laranja-vermelho */
+/* Portfólio diego lopes · tema escuro único com destaque laranja-vermelho */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: auto; }
 [hidden] { display: none !important; }
@@ -44,7 +44,7 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 a:hover .dl .bl, a:focus-visible .dl .bl { transform: translateX(-3px); }
 a:hover .dl .br, a:focus-visible .dl .br { transform: translateX(3px); }
 footer .dl .bl, footer .dl .br { color: var(--accent); }
-footer .sig { display: inline-flex; align-items: center; gap: 8px; }
+footer .sig { display: inline-flex; align-items: center; gap: 8px; text-transform: none; letter-spacing: .02em; }
 @media (prefers-reduced-motion: reduce) { .dl .bl, .dl .br { transition: none; } }
 .hdr nav { display: none; gap: 28px; color: #fff; font-size: 15px; }
 .hdr nav a { text-decoration: none; }
@@ -226,6 +226,10 @@ footer .sig { display: inline-flex; align-items: center; gap: 8px; }
 .contact span { user-select: all; }
 footer { border-top: 1px solid var(--line); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px max(28px, env(safe-area-inset-bottom, 0px)); color: var(--muted); }
+footer .foot-contact { display: inline-flex; flex-wrap: wrap; gap: 6px 24px; text-transform: none; letter-spacing: .01em; font-size: 16px; color: var(--fg); }
+footer .foot-contact a { border-bottom: 1px solid var(--accent); }
+footer .sig { color: var(--fg); font-size: 16px; }
+footer .sig .dl { font-size: 18px; }
 footer a { text-decoration: none; } footer a:hover { color: var(--accent); }
 
 

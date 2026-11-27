@@ -7,7 +7,7 @@ const unbounded = Unbounded({ variable: "--font-unbounded", subsets: ["latin"], 
 const hanken = Hanken_Grotesk({ variable: "--font-hanken", subsets: ["latin"], weight: ["400", "500", "600", "700"], style: ["normal", "italic"] });
 const plexMono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"], weight: ["400", "500"] });
 
-const titulo = "Diego Lopes · Sites, sistemas e agentes de IA";
+const titulo = "diego lopes · Sites, sistemas e agentes de IA";
 const descricao =
   "Sites, sistemas e agentes de IA para empresas que querem crescer na internet. Do design ao ar, você fala direto com quem faz.";
 
@@ -36,7 +36,7 @@ const jsonLd = {
   jobTitle: "Desenvolvedor de sites, sistemas e agentes de IA",
   url: SITE_URL,
   email: `mailto:${contato.email}`,
-  sameAs: [contato.linkedin, contato.github],
+  telephone: contato.telefone,
   knowsAbout: ["Sites institucionais", "Sistemas e plataformas", "Agentes de IA", "Lojas virtuais", "UI/UX Design", "Next.js", "React", "TypeScript"],
 };
 

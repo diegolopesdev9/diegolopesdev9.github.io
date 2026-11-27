@@ -4,6 +4,5 @@ export const SITE_URL = "https://diegolopesdev9.github.io";
 export const contato = {
   whatsapp: "https://wa.me/5515996118670",
   email: "diegolopes.dev9@gmail.com",
-  linkedin: "https://www.linkedin.com/in/diegolopesoliveira",
-  github: "https://github.com/diegolopesdev9",
+  telefone: "+55 15 99611-8670",
 };
