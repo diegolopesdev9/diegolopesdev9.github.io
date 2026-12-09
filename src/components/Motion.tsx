@@ -133,6 +133,10 @@ export default function Motion() {
         pvCount.textContent = String(i + 1).padStart(2, "0");
       };
 
+      // quanto da rolagem de cada projeto fica parado na primeira tela antes da página começar a rolar
+      // (o Mundo do Bento segura mais, para a tela de boas-vindas aparecer inteira)
+      const holdFor = (r: HTMLElement) => (r.dataset.name === "Mundo do Bento" ? 0.45 : 0.18);
+
       const mm = gsap.matchMedia();
       mm.add("(min-width: 1000px)", () => {
         rows[0].classList.add("on");
@@ -142,12 +146,12 @@ export default function Motion() {
           ScrollTrigger.create({ trigger: r, start: "top 55%", end: last ? "max" : "bottom 55%", onToggle: (s) => s.isActive && activate(i) });
           const im = imgs[i];
           if (im?.classList.contains("tall")) {
-            // percorre a página inteira do projeto, devagar: a linha é alta para dar distância
-            gsap.fromTo(im, { y: 0 }, {
-              y: () => -(im.offsetHeight - frame.clientHeight),
-              ease: "none",
-              scrollTrigger: { trigger: r, start: "top 60%", end: "bottom 40%", scrub: 1, invalidateOnRefresh: true },
-            });
+            // percorre a página inteira do projeto, devagar: a linha é alta para dar distância.
+            // Antes de rolar, segura a primeira tela (a de boas-vindas) por um trecho da rolagem.
+            gsap.timeline({ scrollTrigger: { trigger: r, start: "top 60%", end: "bottom 40%", scrub: 1, invalidateOnRefresh: true } })
+              .set(im, { y: 0 }, 0)
+              .to({}, { duration: holdFor(r) })
+              .to(im, { y: () => -(im.offsetHeight - frame.clientHeight), ease: "none", duration: 1 });
           }
           const h = () => activate(i);
           r.addEventListener("mouseenter", h);
@@ -155,10 +159,10 @@ export default function Motion() {
         });
         gsap.from(".preview", { opacity: 0, y: 40, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".idx-grid", start: "top 75%" } });
 
-        // agente: a conversa acontece com a seção travada
-        const ag = q(".agent")!;
+        // web apps: os painéis passam um a um com a seção travada
+        const ag = q(".apps")!;
         ag.classList.add("pinned");
-        ScrollTrigger.create({ trigger: ag, start: "top top", end: "+=170%", pin: true, scrub: 0.6, animation: agentTimeline() });
+        ScrollTrigger.create({ trigger: ag, start: "top top", end: "+=160%", pin: true, scrub: 0.6, animation: deckTimeline(), onUpdate: (s) => setDeck(s.progress) });
 
         // processo travado na horizontal
         const proc = q(".proc")!;
@@ -190,14 +194,14 @@ export default function Motion() {
             scale: 1, rotate: 0, opacity: 1, ease: "none",
             scrollTrigger: { trigger: stage, start: "top bottom", end: "top 30%", scrub: 0.5 },
           });
-          gsap.fromTo(shot, { y: 0 }, {
-            y: () => -(shot.offsetHeight - screen.clientHeight), ease: "none",
-            scrollTrigger: { trigger: stage, start: "top 70px", endTrigger: r, end: "bottom bottom", scrub: 0.8, invalidateOnRefresh: true },
-          });
+          gsap.timeline({ scrollTrigger: { trigger: stage, start: "top 70px", endTrigger: r, end: "bottom bottom", scrub: 0.8, invalidateOnRefresh: true } })
+            .set(shot, { y: 0 }, 0)
+            .to({}, { duration: holdFor(r) })
+            .to(shot, { y: () => -(shot.offsetHeight - screen.clientHeight), ease: "none", duration: 1 });
         });
 
-        // agente: o aparelho trava e a conversa acontece
-        ScrollTrigger.create({ trigger: ".agent-stage", start: "center center", end: "+=160%", pin: true, scrub: 0.6, animation: agentTimeline() });
+        // web apps: as cartas dos painéis travam e passam uma a uma
+        ScrollTrigger.create({ trigger: ".apps-stage", start: "center center", end: "+=150%", pin: true, scrub: 0.6, animation: deckTimeline(), onUpdate: (s) => setDeck(s.progress) });
 
         // processo: os passos passam de lado com a seção travada
         const proc = q(".proc")!;
@@ -245,20 +249,28 @@ export default function Motion() {
         ScrollTrigger.create({ trigger: ".close", start: "top top", end: "+=130%", pin: true, scrub: 0.6, animation: ct, invalidateOnRefresh: true });
       }
 
-      function agentTimeline() {
-        const msgs = qa(".a-body .a-msg");
-        const typing = q(".a-typing")!;
-        const tl = gsap.timeline({ defaults: { ease: "power2.out" } });
-        tl.set(msgs, { autoAlpha: 0, y: 14, display: "none" }, 0);
-        msgs.forEach((m, i) => {
-          if (i === msgs.length - 1) tl.set(typing, { display: "flex" }).to({}, { duration: 0.6 }).set(typing, { display: "none" });
-          tl.set(m, { display: "block" }).to(m, { autoAlpha: 1, y: 0, duration: 0.4 }).to({}, { duration: 0.25 });
-        });
-        tl.fromTo(".a-crm", { autoAlpha: 0, y: 30, scale: 0.92 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.6)" });
-        tl.to({}, { duration: 0.4 });
+      // web apps: a carta da frente sai voando e a de trás vem para a frente.
+      // As funções buscam os elementos por conta própria porque são chamadas antes deste trecho.
+      function setDeck(p: number) {
+        const i = p < 0.27 ? 0 : p < 0.67 ? 1 : 2; // troca no meio da passagem de cada carta
+        const card = qa(".card-app")[i];
+        q(".deck-name")!.textContent = q("b", card)?.textContent ?? "";
+        q(".deck-n")!.textContent = String(i + 1).padStart(2, "0");
+      }
+      function deckTimeline() {
+        const [c1, c2, c3] = qa(".card-app");
+        const tl = gsap.timeline({ defaults: { ease: "power2.inOut" } });
+        tl.set(c1, { yPercent: 0, scale: 1, rotate: 0, opacity: 1 }, 0)
+          .set(c2, { yPercent: -5, scale: 0.93, rotate: 0, opacity: 1 }, 0)
+          .set(c3, { yPercent: -10, scale: 0.86, rotate: 0, opacity: 1 }, 0)
+          .to(c1, { yPercent: -125, rotate: -7, opacity: 0, duration: 0.6 }, 0.25)
+          .to(c2, { yPercent: 0, scale: 1, duration: 0.6 }, 0.25)
+          .to(c3, { yPercent: -5, scale: 0.93, duration: 0.6 }, 0.25)
+          .to(c2, { yPercent: -125, rotate: 6, opacity: 0, duration: 0.6 }, 1.1)
+          .to(c3, { yPercent: 0, scale: 1, duration: 0.6 }, 1.1)
+          .to({}, { duration: 0.4 });
         return tl;
       }
-      gsap.fromTo(".agent-bg", { scale: 0.85, opacity: 0.4 }, { scale: 1.1, opacity: 1, ease: "none", scrollTrigger: { trigger: ".agent", start: "top bottom", end: "bottom top", scrub: true } });
 
       // ---------- 4. letreiro que reage à velocidade da rolagem ----------
       const tweens = qa(".mq-inner").map((el, i) =>

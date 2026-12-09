@@ -7,9 +7,9 @@ const unbounded = Unbounded({ variable: "--font-unbounded", subsets: ["latin"], 
 const hanken = Hanken_Grotesk({ variable: "--font-hanken", subsets: ["latin"], weight: ["400", "500", "600", "700"], style: ["normal", "italic"] });
 const plexMono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"], weight: ["400", "500"] });
 
-const titulo = "diego lopes · Sites, sistemas e agentes de IA";
+const titulo = "diego lopes · Sites e web apps sob medida";
 const descricao =
-  "Sites, sistemas e agentes de IA para empresas que querem crescer na internet. Do design ao ar, você fala direto com quem faz.";
+  "Sites, web apps e sistemas sob medida para empresas que querem crescer na internet. Do design ao ar, você fala direto com quem faz.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -33,11 +33,11 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Diego Lopes",
-  jobTitle: "Desenvolvedor de sites, sistemas e agentes de IA",
+  jobTitle: "Desenvolvedor de sites e web apps",
   url: SITE_URL,
   email: `mailto:${contato.email}`,
   telephone: contato.telefone,
-  knowsAbout: ["Sites institucionais", "Sistemas e plataformas", "Agentes de IA", "Lojas virtuais", "UI/UX Design", "Next.js", "React", "TypeScript"],
+  knowsAbout: ["Sites institucionais", "Web apps", "Sistemas e plataformas", "Lojas virtuais", "UI/UX Design", "Next.js", "React", "TypeScript"],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
