@@ -20,7 +20,7 @@ export default function Home() {
       <main id="topo">
 
         <section className="lens" aria-labelledby="t-lens">
-          <div className="lens-img"><img src="/img/garimpeira-hero.jpg" alt="Página inicial da loja virtual A Garimpeirabr, feita por diego lopes" width="1280" height="730" /></div>
+          <div className="lens-img"><img src="/img/garimpeira-hero.jpg" alt="Página inicial da loja virtual a garimpeirabr, feita por diego lopes" width="1280" height="730" /></div>
           <div className="lens-mask" aria-hidden="true"><span className="lens-word">No ar</span></div>
           <div className="lens-ui">
             <div className="wrap lens-top mono"><span>Sites · web apps · sistemas</span>
@@ -33,7 +33,7 @@ export default function Home() {
           </div>
           <div className="lens-cap">
             <div className="wrap">
-              <div><span className="mono acc">Projeto em destaque</span><h2>A Garimpeirabr</h2><p>Loja de moda circular feita de ponta a ponta: o site, o painel de gestão e as integrações de pagamento e frete.</p></div>
+              <div><span className="mono acc">Projeto em destaque</span><h2>a garimpeirabr</h2><p>Brechó online feito de ponta a ponta, para quem compra para usar e para quem revende: o site, o painel de gestão e as integrações de pagamento e frete.</p></div>
               <a className="pill" href="https://www.agarimpeirabr.com.br" target="_blank" rel="noopener noreferrer">Ver a loja ↗</a>
             </div>
           </div>
@@ -53,14 +53,14 @@ export default function Home() {
             <div className="sec-label mono"><span id="t-idx">Projetos no ar</span><span>05 em destaque</span></div>
             <div className="idx-grid">
               <ol className="idx-list">
-                <li className="row long" data-i="0" data-name="A Garimpeirabr">
+                <li className="row long" data-i="0" data-name="a garimpeirabr">
                   <div className="row-in">
-                  <h3>A Garimpeirabr<span className="dot">.</span></h3>
-                  <div className="meta mono"><span>E-commerce completo</span><span>Front-end e back-end</span><span>Moda circular</span></div>
-                  <p>Loja, pagamento com Mercado Pago, frete calculado e um painel com pedidos e clientes. A cliente recebe avisos por e-mail e WhatsApp a cada etapa do pedido. Ainda tem blog com colunistas e posts e Reels do Instagram gerados pelo próprio painel.</p>
+                  <h3>a garimpeirabr<span className="dot">.</span></h3>
+                  <div className="meta mono"><span>E-commerce completo</span><span>Varejo e atacado</span><span>Moda circular</span></div>
+                  <p>Loja para quem compra para usar e para brechós que revendem: packs montados peça por peça com preço de atacado, sacolinha que junta compras num frete só e drop toda semana. No painel, a foto da etiqueta vira a ficha da peça com QR, e a cliente recebe avisos por e-mail e WhatsApp a cada etapa do pedido.</p>
                   <a href="https://www.agarimpeirabr.com.br" target="_blank" rel="noopener noreferrer">Ver no ar ↗</a>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">01 / 05</span><span className="m-name">A Garimpeirabr</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/garimpeira-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">01 / 05</span><span className="m-name">a garimpeirabr</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/garimpeira-mobile.jpg" alt="" loading="lazy" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
                 <li className="row long" data-i="1" data-name="TENET AI">
@@ -112,7 +112,7 @@ export default function Home() {
                   <img className="tall" src="/img/ouncetrade-full.jpg" alt="" />
                   <img className="tall" src="/img/bento-full.jpg" alt="" />
                 </div>
-                <div className="pv-meta mono"><span className="pv-name">A Garimpeirabr</span><span className="pv-count"><b>01</b> / 05</span></div>
+                <div className="pv-meta mono"><span className="pv-name">a garimpeirabr</span><span className="pv-count"><b>01</b> / 05</span></div>
               </div>
             </div>
             <div className="also mono"><span>Também: <b>SDR Copilot</b> (IA para reuniões de venda) · <b>TenetView AI</b> (app de análise de mercado) · <b>ASPX Group</b> (confidencial)</span></div>
