@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     url: "/",
     title: titulo,
     description: descricao,
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: titulo }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: titulo }],
   },
-  twitter: { card: "summary_large_image", title: titulo, description: descricao, images: ["/og.png"] },
+  twitter: { card: "summary_large_image", title: titulo, description: descricao, images: ["/og.jpg"] },
 };
 
 export const viewport: Viewport = { themeColor: "#0D0C0A", colorScheme: "dark", viewportFit: "cover" };
