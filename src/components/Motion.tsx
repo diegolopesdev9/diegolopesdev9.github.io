@@ -114,7 +114,7 @@ export default function Motion() {
 
       // ---------- 3. projetos com prévia fixa ----------
       const rows = qa(".row");
-      const imgs = qa<HTMLImageElement>(".pv-frame img");
+      const imgs = qa(".pv-frame > *"); // imagens e vídeos, na ordem dos projetos
       const pvName = q(".pv-name")!;
       const pvCount = q(".pv-count b")!;
       const frame = q(".pv-frame")!;
@@ -134,8 +134,7 @@ export default function Motion() {
       };
 
       // quanto da rolagem de cada projeto fica parado na primeira tela antes da página começar a rolar
-      // (o Mundo do Bento segura mais, para a tela de boas-vindas aparecer inteira)
-      const holdFor = (r: HTMLElement) => (r.dataset.name === "Mundo do Bento" ? 0.45 : 0.18);
+      const HOLD = 0.18;
 
       const mm = gsap.matchMedia();
       mm.add("(min-width: 1000px)", () => {
@@ -150,7 +149,7 @@ export default function Motion() {
             // Antes de rolar, segura a primeira tela (a de boas-vindas) por um trecho da rolagem.
             gsap.timeline({ scrollTrigger: { trigger: r, start: "top 60%", end: "bottom 40%", scrub: 1, invalidateOnRefresh: true } })
               .set(im, { y: 0 }, 0)
-              .to({}, { duration: holdFor(r) })
+              .to({}, { duration: HOLD })
               .to(im, { y: () => -(im.offsetHeight - frame.clientHeight), ease: "none", duration: 1 });
           }
           const h = () => activate(i);
@@ -189,14 +188,15 @@ export default function Motion() {
           const shot = q<HTMLImageElement>(".m-shot", r);
           const screen = q(".device-screen", r);
           const device = q(".device", r);
-          if (!stage || !shot || !screen || !device) return;
+          if (!stage || !screen || !device) return;
           gsap.fromTo(device, { scale: 0.86, rotate: -2, opacity: 0.5 }, {
             scale: 1, rotate: 0, opacity: 1, ease: "none",
             scrollTrigger: { trigger: stage, start: "top bottom", end: "top 30%", scrub: 0.5 },
           });
+          if (!shot) return; // projeto com vídeo: toca sozinho, não rola
           gsap.timeline({ scrollTrigger: { trigger: stage, start: "top 70px", endTrigger: r, end: "bottom bottom", scrub: 0.8, invalidateOnRefresh: true } })
             .set(shot, { y: 0 }, 0)
-            .to({}, { duration: holdFor(r) })
+            .to({}, { duration: HOLD })
             .to(shot, { y: () => -(shot.offsetHeight - screen.clientHeight), ease: "none", duration: 1 });
         });
 

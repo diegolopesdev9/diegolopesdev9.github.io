@@ -123,9 +123,9 @@ footer .sig { display: inline-flex; align-items: center; gap: 8px; text-transfor
   .js-motion .row.on h3 .dot { color: var(--accent); }
   .preview { display: block; position: sticky; top: calc(50svh - (min(100%, (100svh - 160px) * 1.45) / 1.45) / 2 + 20px); width: 100%; max-width: calc((100svh - 160px) * 1.45); justify-self: end; }
   .pv-frame { position: relative; aspect-ratio: 1.45; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--bg-2); }
-  .pv-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; clip-path: inset(100% 0 0 0); }
+  .pv-frame img, .pv-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; clip-path: inset(100% 0 0 0); }
   .pv-frame img.tall { height: auto; bottom: auto; object-fit: initial; }
-  .pv-frame img.on { clip-path: inset(0 0 0 0); }
+  .pv-frame img.on, .pv-frame video.on { clip-path: inset(0 0 0 0); }
   .pv-meta { display: flex; justify-content: space-between; margin-top: 12px; color: var(--muted); }
   .pv-count b { color: var(--fg); font-weight: 500; }
 }
@@ -261,15 +261,14 @@ html:not(.js-motion) .close-stage { display: none; }
   .device-bar i { width: 8px; height: 8px; border-radius: 50%; border: 1px solid var(--dim); }
   .device-bar span { margin-left: 6px; font-family: var(--f-mono); font-size: 11px; color: var(--muted); }
   .device.browser .device-screen { aspect-ratio: 4 / 3.8; }
-  .device.tablet { width: 100%; border-radius: 22px; padding: 12px 14px 12px 22px; display: flex; }
-  .device.tablet .device-screen { flex: 1; aspect-ratio: 16 / 10; border-radius: 10px; background: #050504; }
-  .device-cam { position: absolute; z-index: 2; left: 8px; top: 50%; margin-top: -3px; width: 6px; height: 6px; border-radius: 50%; background: #2A2722; }
   .device-screen { position: relative; overflow: hidden; background: #fff; }
   .m-shot { width: 100%; height: auto; display: block; will-change: transform; }
+  .m-video { width: 100%; height: 100%; display: block; object-fit: cover; }
 
   /* com movimento: o aparelho fica preso na tela enquanto a página do cliente rola dentro dele */
   .js-motion .m-stage { position: sticky; top: calc(var(--hdr) + 6px); height: calc(100svh - var(--hdr) - 12px); justify-content: center; margin-top: 8px; }
   .js-motion .m-space { display: block; height: 140svh; }
+  .js-motion .m-stage:has(.m-video) + .m-space { height: 70svh; } /* o vídeo toca sozinho: prende por menos tempo */
 
 
   /* processo: os passos passam de lado com a seção travada */

@@ -1,3 +1,4 @@
+import DemoVideo from "@/components/DemoVideo";
 import Motion from "@/components/Motion";
 
 // A página é estática (export para o GitHub Pages). Todo o movimento fica em <Motion />,
@@ -60,7 +61,7 @@ export default function Home() {
                   <p>Loja para quem compra para usar e para brechós que revendem: packs montados peça por peça com preço de atacado, sacolinha que junta compras num frete só e drop toda semana. No painel, a foto da etiqueta vira a ficha da peça com QR, e a cliente recebe avisos por e-mail e WhatsApp a cada etapa do pedido.</p>
                   <a href="https://www.agarimpeirabr.com.br" target="_blank" rel="noopener noreferrer">Ver no ar ↗</a>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">01 / 05</span><span className="m-name">a garimpeirabr</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/garimpeira-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">01 / 05</span><span className="m-name">a garimpeirabr</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><DemoVideo className="m-video" src="/video/garimpeira-cel.mp4" poster="/video/garimpeira-cel.jpg" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
                 <li className="row long" data-i="1" data-name="TENET AI">
@@ -96,21 +97,21 @@ export default function Home() {
                 <li className="row long" data-i="4" data-name="Mundo do Bento">
                   <div className="row-in">
                   <h3>Mundo do Bento<span className="dot">.</span></h3>
-                  <div className="meta mono"><span>App Android + painel web</span><span>Controle parental com jogo</span><span>Uso da família</span></div>
-                  <p>Um jogo de fazendinha em pixel art feito para o tablet do meu filho. Ele cuida da horta, dos bichos e do próprio cachorro, e ganha baús fazendo tarefas de casa com foto. Por baixo, o app controla quais jogos abrem e por quanto tempo. Os pais aprovam tarefas, mandam recados e ligam o timer pelo celular, com sincronização em tempo real e funcionamento sem internet.</p>
+                  <div className="meta mono"><span>Jogo Android 3D + painel dos pais</span><span>Controle parental com jogo</span><span>Uso da família</span></div>
+                  <p>Um jogo 3D feito para o tablet do meu filho. Ele planta, colhe, cuida dos bichos, explora 6 biomas e cavernas secretas, e ganha baús com roupas fazendo tarefas de casa com foto. Nada se compra com dinheiro. Por baixo, o app controla quais jogos abrem e por quanto tempo. Os pais aprovam tarefas, liberam mais minutos, veem o tempo de tela de cada app e trocam recados pelo celular, com sincronização em tempo real e funcionamento sem internet.</p>
                   <span className="mono" style={{ color: "var(--muted)" }}>Projeto pessoal</span>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">05 / 05</span><span className="m-name">Mundo do Bento</span></div><div className="device tablet"><div className="device-cam" /><div className="device-screen"><img className="m-shot" src="/img/bento-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">05 / 05</span><span className="m-name">Mundo do Bento</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><DemoVideo className="m-video" src="/video/bento-cel.mp4" poster="/video/bento-cel.jpg" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
               </ol>
               <div className="preview" aria-hidden="true">
                 <div className="pv-frame">
-                  <img className="tall on" src="/img/garimpeira-full.jpg" alt="" />
+                  <DemoVideo className="on" src="/video/garimpeira-desk.mp4" poster="/video/garimpeira-desk.jpg" />
                   <img className="tall" src="/img/tenet-full.jpg" alt="" />
                   <img className="tall" src="/img/brechorama-full.jpg" alt="" />
                   <img className="tall" src="/img/ouncetrade-full.jpg" alt="" />
-                  <img className="tall" src="/img/bento-full.jpg" alt="" />
+                  <DemoVideo src="/video/bento-desk.mp4" poster="/video/bento-desk.jpg" />
                 </div>
                 <div className="pv-meta mono"><span className="pv-name">a garimpeirabr</span><span className="pv-count"><b>01</b> / 05</span></div>
               </div>
@@ -154,7 +155,7 @@ export default function Home() {
               <div className="deck">
                 <figure className="card-app" data-n="01"><div className="ca-bar"><b>TENET AI</b><span className="mono">painel do cliente</span></div><div className="ca-shot"><img src="/img/tenet-painel.jpg" alt="Painel do cliente da TENET AI com métricas" loading="lazy" /></div></figure>
                 <figure className="card-app" data-n="02"><div className="ca-bar"><b>OunceTrade</b><span className="mono">plataforma</span></div><div className="ca-shot top"><img src="/img/ouncetrade-full.jpg" alt="Painel do OunceTrade com a banca e os robôs" loading="lazy" /></div></figure>
-                <figure className="card-app" data-n="03"><div className="ca-bar"><b>Mundo do Bento</b><span className="mono">painel dos pais</span></div><div className="ca-shot top"><img src="/img/bento-painel.jpg" alt="Painel dos pais do Mundo do Bento" loading="lazy" /></div></figure>
+                <figure className="card-app" data-n="03"><div className="ca-bar"><b>Mundo do Bento</b><span className="mono">painel dos pais</span></div><div className="ca-shot top"><img src="/img/bento-painel-novo.jpg" alt="Painel dos pais do Mundo do Bento com o tempo de tela por aplicativo" loading="lazy" /></div></figure>
               </div>
               <div className="deck-meta mono"><span className="deck-name">TENET AI</span><span><b className="deck-n">01</b> / 03</span></div>
             </div>
