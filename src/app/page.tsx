@@ -24,11 +24,11 @@ export default function Home() {
           <div className="lens-img"><img src="/img/garimpeira-hero.jpg" alt="Página inicial da loja virtual a garimpeirabr, feita por diego lopes" width="1280" height="730" /></div>
           <div className="lens-mask" aria-hidden="true"><span className="lens-word">No ar</span></div>
           <div className="lens-ui">
-            <div className="wrap lens-top mono"><span>Sites · web apps · sistemas</span>
+            <div className="wrap lens-top mono"><span>Da ideia ao sistema no ar</span>
             </div>
             <div className="wrap">
-              <h1 id="t-lens" className="lens-sub">Sites, web apps e sistemas sob medida para empresas que querem <b>crescer na internet</b>. Do design ao ar, você fala direto com quem faz.</h1>
-              <a className="cta-main" href="https://wa.me/5515996118670?text=Ol%C3%A1%2C%20Diego!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">Pedir orçamento ↗</a>
+              <h1 id="t-lens" className="lens-sub">Você traz a necessidade, o problema ou a ideia. Eu crio a <b>solução completa</b>, do desenho ao sistema rodando.</h1>
+              <a className="cta-main" href="https://wa.me/5515996118670?text=Ol%C3%A1%2C%20Diego!%20Tenho%20uma%20ideia%20e%20quero%20conversar." target="_blank" rel="noopener noreferrer">Contar a minha ideia ↗</a>
               <span className="scroll-cue mono"><i aria-hidden="true"></i>Explore</span>
             </div>
           </div>
@@ -43,15 +43,15 @@ export default function Home() {
 
         <section className="manifesto" aria-label="Quem faz">
           <div className="wrap">
-            <p className="split-words">Eu desenho, programo e coloco no ar sites institucionais, web apps, plataformas e lojas virtuais para empresas de <span className="hot">qualquer setor</span>. Sem agência no meio: você fala com quem faz, do primeiro rascunho ao <span className="hot">sistema rodando</span>.</p>
-            <div className="manifesto-meta mono"><span>Design no Figma</span><span>Código sob medida</span><span>Publicação e suporte</span></div>
+            <p className="split-words">Você não precisa chegar com um projeto pronto. Me conte o que precisa resolver: eu penso a solução, desenho, programo o site e o sistema por trás, integro com o que você já usa e coloco no ar. Uma pessoa cuida de tudo, de <span className="hot">ponta a ponta</span>, e você fala direto com <span className="hot">quem faz</span>.</p>
+            <div className="manifesto-meta mono"><span>Ideia e escopo</span><span>Design e código</span><span>No ar e suporte</span></div>
           </div>
         </section>
 
 
         <section className="idx" id="projetos" aria-labelledby="t-idx">
           <div className="wrap">
-            <div className="sec-label mono"><span id="t-idx">Projetos no ar</span><span>05 em destaque</span></div>
+            <div className="sec-label mono"><span id="t-idx">Projetos no ar</span><span>08 em destaque</span></div>
             <div className="idx-grid">
               <ol className="idx-list">
                 <li className="row long" data-i="0" data-name="a garimpeirabr">
@@ -61,7 +61,7 @@ export default function Home() {
                   <p>Loja para quem compra para usar e para brechós que revendem: packs montados peça por peça com preço de atacado, sacolinha que junta compras num frete só e drop toda semana. No painel, a foto da etiqueta vira a ficha da peça com QR, e a cliente recebe avisos por e-mail e WhatsApp a cada etapa do pedido.</p>
                   <a href="https://www.agarimpeirabr.com.br" target="_blank" rel="noopener noreferrer">Ver no ar ↗</a>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">01 / 05</span><span className="m-name">a garimpeirabr</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><DemoVideo className="m-video" src="/video/garimpeira-cel.mp4" poster="/video/garimpeira-cel.jpg" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">01 / 08</span><span className="m-name">a garimpeirabr</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><DemoVideo className="m-video" src="/video/garimpeira-cel.mp4" poster="/video/garimpeira-cel.jpg" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
                 <li className="row long" data-i="1" data-name="TENET AI">
@@ -71,7 +71,7 @@ export default function Home() {
                   <p>Plataforma SaaS multiempresa: cada cliente tem o próprio painel com métricas, atendimentos, base de conhecimento e integrações, além de planos e assinaturas gerenciados por um painel de administração.</p>
                   <a href="https://www.tenetai.com.br" target="_blank" rel="noopener noreferrer">Ver o site ↗</a>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">02 / 05</span><span className="m-name">TENET AI</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/tenet-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">02 / 08</span><span className="m-name">TENET AI</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/tenet-mobile.jpg" alt="" loading="lazy" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
                 <li className="row long" data-i="2" data-name="Brechorama">
@@ -81,27 +81,57 @@ export default function Home() {
                   <p>Pix e cartão, frete pelos Correios e Jadlog, e-mails de pedido com a marca da loja e um painel com o lucro de cada peça.</p>
                   <a href="https://www.brechorama.com.br" target="_blank" rel="noopener noreferrer">Ver no ar ↗</a>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">03 / 05</span><span className="m-name">Brechorama</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/brechorama-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">03 / 08</span><span className="m-name">Brechorama</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/brechorama-mobile.jpg" alt="" loading="lazy" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
-                <li className="row long" data-i="3" data-name="OunceTrade">
+                <li className="row long" data-i="3" data-name="JB Claudino">
+                  <div className="row-in">
+                  <h3>JB Claudino<span className="dot">.</span></h3>
+                  <div className="meta mono"><span>Site institucional</span><span>Corretor de imóveis</span><span>2026</span></div>
+                  <p>Site de um corretor de imóveis em Sorocaba: vitrine de casas, apartamentos, terrenos e chácaras com painel próprio para cadastrar os imóveis, apresentação do corretor com CRECI e contato direto pelo WhatsApp. Rápido no celular e pronto para o Google.</p>
+                  <a href="https://jbclaudino.com.br" target="_blank" rel="noopener noreferrer">Ver no ar ↗</a>
+                  </div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">04 / 08</span><span className="m-name">JB Claudino</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/jb-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-space" aria-hidden="true" />
+                </li>
+                <li className="row long" data-i="4" data-name="OunceTrade">
                   <div className="row-in">
                   <h3>OunceTrade<span className="dot">.</span></h3>
                   <div className="meta mono"><span>Plataforma</span><span>Robôs de cripto</span><span>Em teste</span></div>
                   <p>Cada usuário monta o seu robô com estratégias prontas, conecta a corretora e acompanha a banca em tempo real. Tem modo simulado para testar sem risco, alertas no Telegram e um painel de administração com convites e uso do servidor.</p>
                   <span className="mono" style={{ color: "var(--muted)" }}>Acesso por convite</span>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">04 / 05</span><span className="m-name">OunceTrade</span></div><div className="device browser"><div className="device-bar"><i /><i /><i /><span>ouncetrade.vercel.app</span></div><div className="device-screen"><img className="m-shot" src="/img/ouncetrade-full.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">05 / 08</span><span className="m-name">OunceTrade</span></div><div className="device browser"><div className="device-bar"><i /><i /><i /><span>ouncetrade.vercel.app</span></div><div className="device-screen"><img className="m-shot" src="/img/ouncetrade-full.jpg" alt="" loading="lazy" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
-                <li className="row long" data-i="4" data-name="Mundo do Bento">
+                <li className="row long" data-i="5" data-name="ASPX Data Room">
+                  <div className="row-in">
+                  <h3>ASPX Data Room<span className="dot">.</span></h3>
+                  <div className="meta mono"><span>Web app</span><span>Portal privado para investidores</span><span>2026</span></div>
+                  <p>Portal fechado para investidores institucionais avaliarem um empreendimento: cada um entra com credencial própria e um token que expira, vê métricas, cenários de implantação e mapa, e abre os documentos por links temporários. Um painel de administração cria, renova e revoga acessos em segundos. Nas imagens, os valores reais estão ocultos.</p>
+                  <span className="mono" style={{ color: "var(--muted)" }}>Acesso restrito</span>
+                  </div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">06 / 08</span><span className="m-name">ASPX Data Room</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/aspx-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-space" aria-hidden="true" />
+                </li>
+                <li className="row long" data-i="6" data-name="SDR Copilot">
+                  <div className="row-in">
+                  <h3>SDR Copilot<span className="dot">.</span></h3>
+                  <div className="meta mono"><span>Web app + extensão</span><span>SaaS para agências</span><span>2026</span></div>
+                  <p>Sistema comercial para agências B2B: uma extensão do navegador grava a reunião de venda no Meet ou no Teams, e o painel monta o dossiê da oportunidade com resumo, dores, orçamento, prazo e a nota de fit com o cliente ideal da agência. O gestor ainda vê a avaliação do vendedor em cada etapa da call e o histórico de cada empresa.</p>
+                  <span className="mono" style={{ color: "var(--muted)" }}>Imagens com dados de demonstração</span>
+                  </div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">07 / 08</span><span className="m-name">SDR Copilot</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><img className="m-shot" src="/img/sdr-mobile.jpg" alt="" loading="lazy" /></div></div></div>
+                <div className="m-space" aria-hidden="true" />
+                </li>
+                <li className="row long" data-i="7" data-name="Mundo do Bento">
                   <div className="row-in">
                   <h3>Mundo do Bento<span className="dot">.</span></h3>
                   <div className="meta mono"><span>Jogo Android 3D + painel dos pais</span><span>Controle parental com jogo</span><span>Uso da família</span></div>
                   <p>Um jogo 3D feito para o tablet do meu filho. Ele planta, colhe, cuida dos bichos, explora 6 biomas e cavernas secretas, e ganha baús com roupas fazendo tarefas de casa com foto. Nada se compra com dinheiro. Por baixo, o app controla quais jogos abrem e por quanto tempo. Os pais aprovam tarefas, liberam mais minutos, veem o tempo de tela de cada app e trocam recados pelo celular, com sincronização em tempo real e funcionamento sem internet.</p>
                   <span className="mono" style={{ color: "var(--muted)" }}>Projeto pessoal</span>
                   </div>
-                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">05 / 05</span><span className="m-name">Mundo do Bento</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><DemoVideo className="m-video" src="/video/bento-cel.mp4" poster="/video/bento-cel.jpg" /></div></div></div>
+                <div className="m-stage" aria-hidden="true"><div className="m-head"><span className="m-n">08 / 08</span><span className="m-name">Mundo do Bento</span></div><div className="device phone"><div className="device-notch" /><div className="device-screen"><DemoVideo className="m-video" src="/video/bento-cel.mp4" poster="/video/bento-cel.jpg" /></div></div></div>
                 <div className="m-space" aria-hidden="true" />
                 </li>
               </ol>
@@ -110,13 +140,16 @@ export default function Home() {
                   <DemoVideo className="on" src="/video/garimpeira-desk.mp4" poster="/video/garimpeira-desk.jpg" />
                   <img className="tall" src="/img/tenet-full.jpg" alt="" />
                   <img className="tall" src="/img/brechorama-full.jpg" alt="" />
+                  <img className="tall" src="/img/jb-full.jpg" alt="" />
                   <img className="tall" src="/img/ouncetrade-full.jpg" alt="" />
+                  <img className="tall" src="/img/aspx-full.jpg" alt="" />
+                  <img className="tall" src="/img/sdr-full.jpg" alt="" />
                   <DemoVideo src="/video/bento-desk.mp4" poster="/video/bento-desk.jpg" />
                 </div>
-                <div className="pv-meta mono"><span className="pv-name">a garimpeirabr</span><span className="pv-count"><b>01</b> / 05</span></div>
+                <div className="pv-meta mono"><span className="pv-name">a garimpeirabr</span><span className="pv-count"><b>01</b> / 08</span></div>
               </div>
             </div>
-            <div className="also mono"><span>Também: <b>SDR Copilot</b> (IA para reuniões de venda) · <b>TenetView AI</b> (app de análise de mercado) · <b>ASPX Group</b> (confidencial)</span></div>
+            <div className="also mono"><span>Também: <b>TenetView AI</b> (app de análise de mercado)</span></div>
           </div>
         </section>
 
@@ -127,7 +160,7 @@ export default function Home() {
             <div className="mq-row fill"><div className="mq-inner"><span>Plataformas <i>✦</i> Lojas virtuais <i>✦</i> Diagnóstico <i>✦</i></span><span>Plataformas <i>✦</i> Lojas virtuais <i>✦</i> Diagnóstico <i>✦</i></span></div></div>
           </div>
           <div className="wrap">
-            <div className="sec-label mono"><span id="t-svc">O que eu faço</span><span>Você não precisa entender de tecnologia</span></div>
+            <div className="sec-label mono"><span id="t-svc">O que eu faço</span><span>Uma solução completa, não só uma tela</span></div>
             <ul className="svc-list">
               <li><h3>Sites institucionais</h3><p>Um site que passa confiança, aparece no Google e transforma visita em contato com o seu comercial.</p><span className="tags mono">Design · SEO · Velocidade</span></li>
               <li><h3>Web apps e sistemas</h3><p>Painéis, área do cliente, plataformas SaaS e integrações com o ERP ou o CRM que a sua empresa já usa.</p><span className="tags mono">Login · ERP · Integrações</span></li>
@@ -165,14 +198,14 @@ export default function Home() {
 
         <section className="proc" id="processo" aria-labelledby="t-proc">
           <div className="wrap">
-            <div className="sec-label mono"><span>Como funciona</span><span>Sem surpresa no caminho</span></div>
-            <h2 id="t-proc">Do primeiro oi ao <span className="acc">projeto no ar</span></h2>
+            <div className="sec-label mono"><span>Como funciona</span><span>De ponta a ponta</span></div>
+            <h2 id="t-proc">Da sua ideia ao <span className="acc">sistema no ar</span></h2>
             <div className="proc-bar" aria-hidden="true"><i /></div>
             <ol className="proc-track" style={{ listStyle: "none", marginBottom: 0 }}>
               <li className="proc-line" aria-hidden="true"><i></i></li>
-              <li className="step"><span className="num">1</span><h3>Conversa</h3><p>Você me conta do negócio pelo WhatsApp. Sem compromisso.</p></li>
-              <li className="step"><span className="num">2</span><h3>Proposta</h3><p>Escopo, prazo e valor fechados por escrito antes de começar.</p></li>
-              <li className="step"><span className="num">3</span><h3>Design</h3><p>Você aprova o visual antes da primeira linha de código.</p></li>
+              <li className="step"><span className="num">1</span><h3>Conversa</h3><p>Você conta a necessidade, o problema ou a ideia pelo WhatsApp. Sem compromisso.</p></li>
+              <li className="step"><span className="num">2</span><h3>Solução</h3><p>Eu idealizo o caminho e fecho escopo, prazo e valor por escrito.</p></li>
+              <li className="step"><span className="num">3</span><h3>Construção</h3><p>Você aprova o visual. Eu programo a tela, o sistema por trás e as integrações.</p></li>
               <li className="step"><span className="num">4</span><h3>No ar</h3><p>Publico no seu domínio, ensino a usar e fico 30 dias de suporte.</p></li>
             </ol>
           </div>

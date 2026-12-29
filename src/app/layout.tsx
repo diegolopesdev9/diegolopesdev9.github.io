@@ -9,7 +9,7 @@ const plexMono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"
 
 const titulo = "diego lopes · Sites e web apps sob medida";
 const descricao =
-  "Sites, web apps e sistemas sob medida para empresas que querem crescer na internet. Do design ao ar, você fala direto com quem faz.";
+  "Você traz a necessidade, o problema ou a ideia; eu crio a solução completa: site, web app ou sistema, do desenho ao ar, de ponta a ponta.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
